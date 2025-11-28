@@ -1,0 +1,262 @@
+/* ---------- PAGE ---------- */
+.college-page {
+  padding: 30px;
+  animation: fadeIn 0.4s ease;
+}
+
+.title {
+  text-align: center;
+  font-weight: 700;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+/* ---------- BACK BUTTON ---------- */
+.back-btn {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 18px;
+  background: #222;
+  color: #fff;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 20px;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: #111;
+  transform: translateX(-4px);
+}
+
+/* ---------- SEARCH ---------- */
+.search-box {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  transition: 0.25s;
+}
+
+.search-box:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0px 3px rgba(0, 123, 255, 0.2);
+}
+
+/* ---------- CATEGORY TABS ---------- */
+.category-tabs {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+}
+
+.tab {
+  padding: 10px 16px;
+  border-radius: 25px;
+  background: #eee;
+  font-size: 14px;
+  cursor: pointer;
+  white-space: nowrap;
+  border: none;
+  transition: 0.3s;
+}
+
+.tab.active {
+  background: #007bff;
+  color: white;
+  font-weight: bold;
+}
+
+.tab:hover {
+  transform: scale(1.05);
+}
+
+/* ---------- VIEW TOGGLE ---------- */
+.view-toggle {
+  background: #222;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 15px;
+  float: right;
+}
+
+/* ---------- SHIMMER ---------- */
+.shimmer-wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 20px;
+}
+
+.shimmer-card {
+  height: 180px;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #e0e0e0 0%, #f2f2f2 50%, #e0e0e0 100%);
+  background-size: 200%;
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200px;
+  }
+  100% {
+    background-position: 200px;
+  }
+}
+
+/* ---------- GRID VIEW ---------- */
+.college-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 20px;
+}
+
+/* ---------- LIST VIEW ---------- */
+.list-view {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.list-view .college-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* ---------- COLLEGE CARD ---------- */
+.college-card {
+  padding: 20px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 7px 25px rgba(0, 0, 0, 0.12);
+  position: relative;
+  cursor: pointer;
+  transition: 0.35s ease;
+  animation: fadeSlideUp 0.6s ease forwards;
+  opacity: 0;
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.college-card:hover {
+  transform: translateY(-5px) scale(1.02);
+}
+
+/* ---------- RANK BADGE ---------- */
+.rank-badge {
+  position: absolute;
+  top: -12px;
+  right: -12px;
+  background: #ff0066;
+  color: white;
+  padding: 8px 12px;
+  font-weight: bold;
+  border-radius: 50px;
+  font-size: 14px;
+  box-shadow: 0 4px 12px rgba(255, 0, 102, 0.4);
+}
+
+/* ---------- CARD HEADER ---------- */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.college-icon {
+  font-size: 32px;
+  color: #333;
+}
+
+/* ---------- BOOKMARK BUTTON ---------- */
+.bookmark-btn {
+  background: #ddd;
+  padding: 8px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.bookmark-btn.saved {
+  background: gold;
+  color: #000;
+}
+
+.bookmark-btn:hover {
+  transform: scale(1.15);
+}
+
+/* ---------- CATEGORY LINE ---------- */
+.cat-line {
+  margin: 6px 0 15px;
+  font-size: 15px;
+  opacity: 0.7;
+}
+
+/* ---------- APPLY BUTTON ---------- */
+.apply-btn {
+  background: #007bff;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.apply-btn:hover {
+  background: #0056b3;
+}
+
+/* ---------- CATEGORY COLOR THEMES ---------- */
+.theme-Engineering {
+  border-left: 6px solid #0059ff;
+}
+
+.theme-MBBSMedical {
+  border-left: 6px solid #ff0044;
+}
+
+.theme-ArtsScience {
+  border-left: 6px solid #8e44ad;
+}
+
+.theme-PhysicalEducation {
+  border-left: 6px solid #27ae60;
+}
+
+.theme-Management {
+  border-left: 6px solid #ff8800;
+}
+
+/* ---------- ANIMATIONS ---------- */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
